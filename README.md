@@ -1,6 +1,7 @@
 <div align="center">
   <img src="./Banner.jpeg" alt="Banner" width="100%" />
 </div>
+
 ---
 
 ### Sobre mí
