@@ -1,16 +1,6 @@
 <div align="center">
   <img src="./Banner.jpeg" alt="Banner" width="100%" />
 </div>
-
-<p align="center">
-  <a href="mailto:tu.correo@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.youtube.com/@tu-canal" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
-
 ---
 
 ### Sobre mí
