@@ -2,13 +2,6 @@
   <img src="./banner.png" alt="Banner Cristian Yanes De Lisio" width="100%" />
 </div>
 
-<h1 align="center">Hola, soy Cristian Yanes De Lisio 👋</h1>
-
-<p align="center">
-  <strong>Estudiante de Lic. en Gestión de TI en UADE</strong><br>
-  Análisis de datos • Estrategia de negocio • Desarrollo & Calidad de Software
-</p>
-
 <p align="center">
   <a href="mailto:tu.correo@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -20,11 +13,11 @@
 
 ---
 
-### 🚀 Sobre mí
+### Sobre mí
 
-* 🎓 Cursando la **Licenciatura en Gestión de Tecnología de la Información** en **UADE**.
+* **Lic. en gestión de TI**, UADE.
 * 📊 Enfocado en **análisis de datos**, **estrategia de negocio** y buenas prácticas de desarrollo y testing.
-* 🎥 Compartiendo contenido y proyectos en mi canal de **YouTube**.
+
 
 ---
 
