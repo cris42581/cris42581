@@ -15,15 +15,16 @@
 
 <p align="left">
   <a href="#herramientas">
-    <img src="https://skillicons.dev/icons?i=vscode,python,ruby,html,css,git,github,gmail"/>
+    <img src="https://skillicons.dev/icons?i=vscode,python,ruby,html,css,git,github,"/>
   </a>
 </p>
 
 ---
 
-### 📊 Estadísticas de GitHub
+### Estadísticas 
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+<p align="left">
+  <a href="#estadísticas">
+    <img src="https://streak-stats.demolab.com/?user=cristianyanes05&theme=transparent&background=0D1117&hide_border=true" alt="Racha de GitHub" />
+  </a>
+</p>
