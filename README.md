@@ -7,19 +7,14 @@
 ### Sobre mí
 
 * **Lic. en gestión de TI**, UADE.
-* 📊 Enfocado en **análisis de datos**, **estrategia de negocio** y buenas prácticas de desarrollo y testing.
-
+* **Búsqueda de soluciones** combinando lógica, datos y diseño limpio.
 
 ---
 
-### 🛠️ Stack y Herramientas
+### Herramientas
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+   <img src="https://skillicons.dev/icons?i=python,ruby,html,css,vscode,git,github" alt="Herramientas" />
 </p>
 
 ---
