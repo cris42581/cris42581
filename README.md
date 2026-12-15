@@ -23,8 +23,8 @@
 
 ### Estadísticas 
 
-<p align="left">
+<p align="center">
   <a href="#estadísticas">
-    <img src="https://streak-stats.demolab.com/?user=cristianyanes05&theme=transparent&background=0D1117&hide_border=true" alt="Racha de GitHub" />
+    <img src="https://streak-stats.demolab.com/?user=cristianyanes05&theme=transparent&background=0D1117&hide_border=true&locale=es" alt="Racha de GitHub" />
   </a>
 </p>
