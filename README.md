@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="./banner.png" alt="Banner" width="100%" height="60%" />
-</div>
-
----
 
 ### Sobre mí
 
