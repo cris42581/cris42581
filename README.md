@@ -26,4 +26,5 @@
 
 ---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cris42581&theme=github-compact" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cris42581&theme=github-compact" width="100%" />
+
