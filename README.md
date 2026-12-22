@@ -23,3 +23,7 @@
     <img src="https://streak-stats.demolab.com/?user=cris42581&theme=transparent&background=0D1117&hide_border=true&locale=es" alt="Racha de GitHub" />
   </a>
 </p>
+
+---
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cris42581&theme=github-compact" width="100%" />
