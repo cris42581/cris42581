@@ -10,7 +10,7 @@
 
 <p align="left">
   <a href="#herramientas">
-    <img src="https://skillicons.dev/icons?i=vscode,py,html,css,git,github,ruby" height="35" />
+    <img src="https://skillicons.dev/icons?i=vscode,py,html,css,git,github" height="30" />
   </a>
 </p>
 
