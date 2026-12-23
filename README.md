@@ -26,6 +26,6 @@
 
 
 <picture>
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cris42581&theme=github-compact&line=0969da&point=ffffff" width="80%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cris42581&theme=github-compact&line=0969da&point=ffffff" width="80%" align="center"/>
 </picture>
 
